@@ -1,0 +1,24 @@
+name: realtime_data_app
+description: Real-time data visualization with Flutter and FastAPI
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  riverpod: ^2.4.8
+  dio: ^5.3.3
+  fl_chart: ^0.65.0
+  web_socket_channel: ^2.4.0
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
